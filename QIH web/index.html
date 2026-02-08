@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QIH Solutions - Quick Innovative Hub | Graphic Design, Video Editing & Automation</title>
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">QIH</div>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="simple-cursor"></div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress"></div>
+
+    <!-- 3D Background Container Removed -->
+
+    <!-- Ambient Background Light Removed -->
+
+    <!-- Floating 3D Shapes Removed -->
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <!-- Using text or an icon if image fails, but keeping image structure -->
+                <img src="bg.png" alt="QIH" class="nav-logo">
+                <span class="logo-text">QIH <span class="highlight">Solutions</span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button class="cta-button"
+                        onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get
+                        Started</button></li>
+            </ul>
+            <div class="mobile-toggle" id="mobileToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="tagline"><i class="fa-solid fa-bolt"></i> Quick Innovation Hub</p>
+                <h1>Transform Your Vision <br> Into <span class="text-gradient">Reality</span></h1>
+                <p>We deliver cutting-edge solutions in Graphic Design, Video Editing, and Automation to elevate your
+                    brand and streamline your workflow.</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn-primary"><i class="fa-solid fa-layer-group"></i> Explore Services</a>
+                    <a href="#contact" class="btn-secondary"><i class="fa-solid fa-rocket"></i> Start Project</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cards">
+                    <div class="float-card" data-tilt>
+                        <div class="card-icon"><i class="fa-solid fa-paintbrush"></i></div>
+                        <div class="card-text">
+                            <h3>Design</h3>
+                            <p>Creative excellence</p>
+                        </div>
+                    </div>
+                    <div class="float-card" data-tilt>
+                        <div class="card-icon"><i class="fa-solid fa-film"></i></div>
+                        <div class="card-text">
+                            <h3>Video</h3>
+                            <p>Stunning visuals</p>
+                        </div>
+                    </div>
+                    <div class="float-card" data-tilt>
+                        <div class="card-icon"><i class="fa-solid fa-robot"></i></div>
+                        <div class="card-text">
+                            <h3>Automation</h3>
+                            <p>Smart solutions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-header">
+            <p class="subtitle">Our Expertise</p>
+            <h2>Next-Gen Digital Solutions</h2>
+            <p>From visual storytelling to deep technical infrastructure.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card" data-tilt>
+                <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+                <h3>Web Design & Landing Pages</h3>
+                <p>High-conversion landing pages and bespoke websites designed to turn visitors into loyal customers.
+                </p>
+                <ul class="service-features">
+                    <li><i class="fa-solid fa-check"></i> UI/UX Strategy & Prototyping</li>
+                    <li><i class="fa-solid fa-check"></i> Responsive Landing Pages</li>
+                    <li><i class="fa-solid fa-check"></i> E-commerce Development</li>
+                    <li><i class="fa-solid fa-check"></i> SEO Optimization</li>
+                </ul>
+            </div>
+
+            <div class="service-card" data-tilt>
+                <div class="service-icon"><i class="fa-brands fa-python"></i></div>
+                <h3>Python & DevOps</h3>
+                <p>Scalable backend systems and automated deployment pipelines built for reliability.</p>
+                <ul class="service-features">
+                    <li><i class="fa-solid fa-check"></i> Custom Python Apps</li>
+                    <li><i class="fa-solid fa-check"></i> API Development</li>
+                    <li><i class="fa-solid fa-check"></i> Docker Containerization</li>
+                    <li><i class="fa-solid fa-check"></i> CI/CD Pipelines</li>
+                </ul>
+            </div>
+
+            <div class="service-card" data-tilt>
+                <div class="service-icon"><i class="fa-solid fa-network-wired"></i></div>
+                <h3>Intelligent Automation</h3>
+                <p>Leveraging n8n and AI to eliminate repetitive tasks and streamline your workflow.</p>
+                <ul class="service-features">
+                    <li><i class="fa-solid fa-check"></i> n8n Workflows</li>
+                    <li><i class="fa-solid fa-check"></i> AI Agent Integration</li>
+                    <li><i class="fa-solid fa-check"></i> CRM Automation</li>
+                    <li><i class="fa-solid fa-check"></i> Lead Management</li>
+                </ul>
+            </div>
+
+            <div class="service-card" data-tilt>
+                <div class="service-icon"><i class="fa-solid fa-clapperboard"></i></div>
+                <h3>Visual Media Production</h3>
+                <p>Premium graphic design and video editing that tells your brand's story with impact.</p>
+                <ul class="service-features">
+                    <li><i class="fa-solid fa-check"></i> 4K Video Editing</li>
+                    <li><i class="fa-solid fa-check"></i> Motion Graphics</li>
+                    <li><i class="fa-solid fa-check"></i> Brand Identity</li>
+                    <li><i class="fa-solid fa-check"></i> Social Media Content</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack / About Section -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Innovate • Integrate • Inspire</h2>
+                <p>At QIH Solutions, we are a Quick Innovative Hub dedicated to transforming businesses through creative
+                    excellence and technological innovation.</p>
+
+                <div class="stats">
+                    <div class="stat-box">
+                        <h3>500+</h3>
+                        <p>Projects</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>200+</h3>
+                        <p>Clients</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-visual">
+                <div class="tech-stack-grid">
+                    <div class="tech-item"><i class="fa-brands fa-python"></i><span>Python</span></div>
+                    <div class="tech-item"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+                    <div class="tech-item"><i class="fa-solid fa-diagram-project"></i><span>n8n</span></div>
+                    <div class="tech-item"><i class="fa-brands fa-figma"></i><span>Figma</span></div>
+                    <div class="tech-item"><i class="fa-solid fa-video"></i><span>Premiere</span></div>
+                    <div class="tech-item"><i class="fa-solid fa-wand-magic-sparkles"></i><span>AI</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <p class="subtitle">Get In Touch</p>
+                <h2>Let's Build Something Amazing</h2>
+                <div class="contact-details">
+                    <div class="detail-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>quickinnovationhub@gmail.com</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>+92 304 8398604</span>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <i class="fa-regular fa-user form-icon"></i>
+                    <input type="text" id="name" name="name" required placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <i class="fa-regular fa-envelope form-icon"></i>
+                    <input type="email" id="email" name="email" required placeholder="Email Address">
+                </div>
+                <div class="form-group">
+                    <i class="fa-solid fa-phone form-icon"></i>
+                    <input type="tel" id="phone" name="phone" required placeholder="Contact Number">
+                </div>
+                <div class="form-group">
+                    <i class="fa-solid fa-list form-icon"></i>
+                    <select id="service" name="service">
+                        <option value="" disabled selected>Select Service</option>
+                        <option value="Graphic Design">Graphic Design</option>
+                        <option value="Video Editing">Video Editing</option>
+                        <option value="Automation">Automation</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group full-width">
+                    <i class="fa-regular fa-comment form-icon"></i>
+                    <textarea id="message" name="message" required
+                        placeholder="Tell us about your project..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>QIH <span class="highlight">Solutions</span></h3>
+                <p>Quick Accurate Hub for modern digital solutions.</p>
+                <div class="social-links">
+                    <a href="https://wa.me/923048398604" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/qih_solutions" target="_blank"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/share/18CPSe3Mkn/" target="_blank"><i
+                            class="fa-brands fa-facebook-f"></i></a>
+                  
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Services</h4>
+                <a href="#services">Design</a>
+                <a href="#services">Development</a>
+                <a href="#services">Automation</a>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#">Privacy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 QIH Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
